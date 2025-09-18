@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: antiquewhite;
+    font-family: 'Times New Roman', Times, serif;
+    scroll-behavior: smooth;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    text-shadow: 5px 5px 10px rgba(0,0,0,0.2);
+    font-size: 30px;
+    background-color: aliceblue;
+
+}
+
+
+
+h1 {
+  font-family: "Bitcount Grid Double Ink", sans-serif;
+  /* optional extra styling */
+  font-weight: 400; /* or 700 etc., matching the weights you loaded */
+font-size: 25px;
+
+}
+
+
+
+#wrapper{
+    height: 100vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.container{
+    height: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 20px;
+    0verflow: hidden;
+    hidden: hidden;
+
+}
+
+
+.container h1{
+    margin: 20px 0;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 3rem;
+
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;  /* center them nicely */
+    gap: 20px;                /* space between cards (if you prefer gap over margin) */
+}
+
+
+.card{
+    width: 32%;
+    position: relative;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    
+}
+
+figcaption{
+    font-size: 16px;
+    font-weight: 500;
+    color:#fff;
+    opacity: 0;
+    border-radius: 0 0 10px 10px;
+    background: rgba(0, 0, 0, 0.5); /* semi-transparent background for better readability */
+    text-align: center; /* center the text */
+}
+
+
+
+.card:hover{
+    transform: scale(1.03);
+    filter: drop-shadow(0 0 10px #333);
+    transition: 0.5s;
+    scroll-behavior: smooth;
+   
+}
+
+
+.card:hover img{
+    filter: grayscale(0%);
+}
+img{
+    height: 100%;
+    width: 100%;
+    filter: blur(4px) grayscale(100%);
+    object-fit: cover;
+}
+
+.card figcaption{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 25px;
+    width: 100%;
+    height: 20%;
+    font-size: 16px;
+    font-weight: 500;
+    color:#fff;
+    opacity: 0;
+    border-radius: 0 0 10px 10px;
+    
+}
+
+.card:hover figcaption{
+    opacity: 1;
+    transform: scale(1.03);
+}
+
+#wrapper{
+    height: 100vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
